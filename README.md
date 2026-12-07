@@ -6,6 +6,7 @@ Releases of SynKasTV app
 <!-- RELEASES-HISTORIC-START -->
 | Fecha (UTC) | Canal | Versión | Version Code | Changelog |
 |-------------|-------|---------|--------------|-----------|
+| 2026-12-07 | `stable` | `1.5.1` | 62 | - Merge pull request #144 from xispalabs/beta<br>- Merge pull request #143 from xispalabs/alpha<br>- Merge pull request #142 from xispalabs/fix/player-color-swap<br>- fix(player): pintar frames FFmpeg en RGBA para evitar colores invertidos<br>- Merge pull request #141 from xispalabs/chore/opentofu-migration |
 | 2026-12-07 | `beta` | `1.5.0-beta.61` | 61 | - Merge pull request #143 from xispalabs/alpha<br>- Merge pull request #142 from xispalabs/fix/player-color-swap<br>- fix(player): pintar frames FFmpeg en RGBA para evitar colores invertidos<br>- Merge pull request #141 from xispalabs/chore/opentofu-migration<br>- chore(infra): adopt OpenTofu with encrypted S3 remote state (ADR 0005) |
 | 2026-12-07 | `stable` | `1.5.0` | 60 | - Merge pull request #140 from xispalabs/beta<br>- Merge pull request #139 from xispalabs/alpha<br>- Merge pull request #138 from xispalabs/feature/profile-visibility-and-avatars<br>- feat(profiles): avatar en el rail, picker Pro y más avatares<br>- chore(release): 1.4.2 [skip ci] |
 | 2026-11-29 | `beta` | `1.4.2-beta.59` | 59 | - Merge pull request #139 from xispalabs/alpha<br>- Merge pull request #138 from xispalabs/feature/profile-visibility-and-avatars<br>- feat(profiles): avatar en el rail, picker Pro y más avatares<br>- chore(release): 1.4.2 [skip ci]<br>- Merge pull request #136 from xispalabs/beta |
